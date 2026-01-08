@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tabla de Métricas Objetivo - Clínica San Rafael</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-size: 14px;
+        }
+        td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #ddd;
+        }
+        tr:hover {
+            background-color: #f8f9fa;
+        }
+        .status-ok {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .status-warning {
+            background-color: #fff3cd;
+            color: #856404;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .status-critical {
+            background-color: #f8d7da;
+            color: #721c24;
+            padding: 5px 10px;
+            border-radius: 3px;
+            font-weight: bold;
+        }
+        .notes {
+            background: #ecf0f1;
+            padding: 15px;
+            border-left: 4px solid #3498db;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Tabla de Métricas Objetivo</h1>
+        <div class="subtitle">
+            Clínica San Rafael - Sistema de Monitoreo<br>
+            Actualizado: 07 de enero de 2026
+        </div>
+        
+        <table>
+            <tr>
+                <th>Métrica</th>
+                <th>Valor Objetivo</th>
+                <th>Valor Actual</th>
+                <th>Estado</th>
+                <th>Observaciones</th>
+            </tr>
+            <tr>
+                <td><strong>Tiempo de espera promedio</strong></td>
+                <td>&lt; 30 minutos</td>
+                <td>45 minutos</td>
+                <td><span class="status-warning">⚠ Excedido</span></td>
+                <td>Aumentó por temporada de gripe</td>
+            </tr>
+            <tr>
+                <td><strong>Ocupación UCI</strong></td>
+                <td>&lt; 85%</td>
+                <td>90%</td>
+                <td><span class="status-critical">✗ Crítico</span></td>
+                <td>Necesita atención urgente</td>
+            </tr>
+            <tr>
+                <td><strong>Ocupación camas generales</strong></td>
+                <td>&lt; 85%</td>
+                <td>85%</td>
+                <td><span class="status-warning">⚠ Límite</span></td>
+                <td>En el límite superior</td>
+            </tr>
+            <tr>
+                <td><strong>Tiempo respuesta emergencia</strong></td>
+                <td>&lt; 10 minutos</td>
+                <td>8 minutos</td>
+                <td><span class="status-ok">✓ Cumple</span></td>
+                <td>Dentro del objetivo</td>
+            </tr>
+            <tr>
+                <td><strong>Disponibilidad de médicos</strong></td>
+                <td>Mínimo 12 por turno</td>
+                <td>15 actualmente</td>
+                <td><span class="status-ok">✓ Cumple</span></td>
+                <td>Buena cobertura</td>
+            </tr>
+            <tr>
+                <td><strong>Ratio enfermero/paciente</strong></td>
+                <td>1:4 o mejor</td>
+                <td>1:6</td>
+                <td><span class="status-warning">⚠ Excedido</span></td>
+                <td>Se requieren más enfermeros</td>
+            </tr>
+            <tr>
+                <td><strong>Pacientes en espera simultáneos</strong></td>
+                <td>&lt; 15 pacientes</td>
+                <td>23 pacientes</td>
+                <td><span class="status-warning">⚠ Excedido</span></td>
+                <td>Peak en horas de la mañana</td>
+            </tr>
+            <tr>
+                <td><strong>Tiempo proceso admisión</strong></td>
+                <td>&lt; 5 minutos</td>
+                <td>4 minutos</td>
+                <td><span class="status-ok">✓ Cumple</span></td>
+                <td>Proceso eficiente</td>
+            </tr>
+            <tr>
+                <td><strong>Satisfacción del paciente</strong></td>
+                <td>&gt; 4.0/5.0</td>
+                <td>3.7/5.0</td>
+                <td><span class="status-warning">⚠ Bajo objetivo</span></td>
+                <td>Afectado por tiempos de espera</td>
+            </tr>
+        </table>
+        
+        <div class="notes">
+            <strong>Notas importantes:</strong>
+            <ul>
+                <li><strong>Métricas críticas:</strong> UCI debe bajar a menos de 85% urgentemente</li>
+                <li><strong>Acciones inmediatas:</strong> Aumentar personal y habilitar camas adicionales</li>
+                <li><strong>Revisión:</strong> Esta tabla se actualiza diariamente a las 08:00 hrs</li>
+                <li><strong>Responsable:</strong> Juan Loyola - Área de Sistemas</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

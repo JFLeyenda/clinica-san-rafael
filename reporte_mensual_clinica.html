@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Reporte Mensual - Clínica San Rafael</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #fff;
+            max-width: 1000px;
+            margin: 40px auto;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            color: #666;
+        }
+        h2 {
+            color: #2c3e50;
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+            margin-top: 30px;
+        }
+        .summary-box {
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th {
+            background-color: #2c3e50;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        .metric-good { color: #27ae60; font-weight: bold; }
+        .metric-bad { color: #e74c3c; font-weight: bold; }
+        .priority-high { background-color: #f8d7da; }
+        .priority-medium { background-color: #fff3cd; }
+        .priority-low { background-color: #d1ecf1; }
+        ul {
+            line-height: 1.8;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #ddd;
+            text-align: center;
+            color: #666;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Reporte Mensual de Operaciones</h1>
+        <div class="subtitle">
+            <strong>Clínica San Rafael</strong><br>
+            Período: Diciembre 2025<br>
+            Generado: 07 de enero de 2026<br>
+            Responsable: Juan Loyola - Área de Sistemas
+        </div>
+    </div>
+    
+    <!-- RESUMEN EJECUTIVO -->
+    <h2>1. Resumen Ejecutivo</h2>
+    <div class="summary-box">
+        <p><strong>Durante el mes de diciembre se atendieron 3,245 pacientes, un incremento del 28% respecto a noviembre debido a la temporada de gripe.</strong></p>
+        
+        <p><strong>Hallazgos principales:</strong></p>
+        <ul>
+            <li>Tiempo de espera promedio aumentó de 35 a 52 minutos (+48%)</li>
+            <li>La UCI alcanzó 100% de capacidad en 5 ocasiones</li>
+            <li>Se registraron 18 incidentes críticos (vs 12 en noviembre)</li>
+            <li>Personal médico reporta sobrecarga laboral</li>
+        </ul>
+        
+        <p><strong>Recomendaciones prioritarias:</strong></p>
+        <ol>
+            <li>Contratar 3 médicos adicionales para enero-marzo</li>
+            <li>Implementar sistema de citas escalonadas</li>
+            <li>Habilitar 5 camas adicionales como UCI temporal</li>
+        </ol>
+    </div>
+    
+    <!-- MÉTRICAS Y KPIs -->
+    <h2>2. Métricas y KPIs</h2>
+    <table>
+        <tr>
+            <th>Métrica</th>
+            <th>Objetivo</th>
+            <th>Diciembre</th>
+            <th>Noviembre</th>
+            <th>Tendencia</th>
+        </tr>
+        <tr>
+            <td>Pacientes atendidos</td>
+            <td>2,500</td>
+            <td>3,245</td>
+            <td>2,532</td>
+            <td class="metric-good">↑ +28%</td>
+        </tr>
+        <tr>
+            <td>Tiempo promedio espera</td>
+            <td>< 30 min</td>
+            <td class="metric-bad">52 min</td>
+            <td>35 min</td>
+            <td class="metric-bad">↑ +48%</td>
+        </tr>
+        <tr>
+            <td>Ocupación camas generales</td>
+            <td>< 85%</td>
+            <td>82%</td>
+            <td>75%</td>
+            <td class="metric-good">✓ Dentro</td>
+        </tr>
+        <tr>
+            <td>Ocupación UCI</td>
+            <td>< 85%</td>
+            <td class="metric-bad">91%</td>
+            <td>78%</td>
+            <td class="metric-bad">↑ Crítico</td>
+        </tr>
+        <tr>
+            <td>Tiempo resolución emergencias</td>
+            <td>< 15 min</td>
+            <td>12 min</td>
+            <td>11 min</td>
+            <td class="metric-good">✓ Cumple</td>
+        </tr>
+        <tr>
+            <td>Satisfacción pacientes</td>
+            <td>> 4.0/5</td>
+            <td class="metric-bad">3.5/5</td>
+            <td>4.2/5</td>
+            <td class="metric-bad">↓ -17%</td>
+        </tr>
+    </table>
+    
+    <!-- ANÁLISIS DE INCIDENTES -->
+    <h2>3. Análisis de Incidentes</h2>
+    
+    <p><strong>Total de incidentes registrados: 45</strong></p>
+    
+    <table>
+        <tr>
+            <th>Tipo de Incidente</th>
+            <th>Cantidad</th>
+            <th>Tiempo Promedio Resolución</th>
+        </tr>
+        <tr>
+            <td>UCI sin camas disponibles</td>
+            <td>18 (crítico)</td>
+            <td>25 minutos</td>
+        </tr>
+        <tr>
+            <td>Tiempo espera > 2 horas</td>
+            <td>12</td>
+            <td>45 minutos</td>
+        </tr>
+        <tr>
+            <td>Falta personal en turno</td>
+            <td>8</td>
+            <td>1.5 horas</td>
+        </tr>
+        <tr>
+            <td>Equipos no disponibles</td>
+            <td>4</td>
+            <td>20 minutos</td>
+        </tr>
+        <tr>
+            <td>Sistema de registro lento</td>
+            <td>3</td>
+            <td>30 minutos</td>
+        </tr>
+    </table>
+    
+    <p><strong>Incidente crítico destacado:</strong></p>
+    <div class="summary-box">
+        <strong>Fecha:</strong> 18 de diciembre, 20:30 hrs<br>
+        <strong>Problema:</strong> UCI al 100% de capacidad con 3 pacientes críticos en espera<br>
+        <strong>Resolución:</strong> Se habilitaron 2 camas de observación como UCI temporal y se trasladó a 1 paciente estable a clínica asociada<br>
+        <strong>Tiempo resolución:</strong> 40 minutos<br>
+        <strong>Lección aprendida:</strong> Necesitamos protocolo más rápido para activar camas temporales
+    </div>
+    
+    <!-- ÁREAS DE MEJORA -->
+    <h2>4. Áreas de Mejora Identificadas</h2>
+    
+    <table>
+        <tr>
+            <th>Problema</th>
+            <th>Impacto</th>
+            <th>Causa Probable</th>
+            <th>Prioridad</th>
+        </tr>
+        <tr class="priority-high">
+            <td>Tiempos de espera elevados</td>
+            <td>Alto - Afecta satisfacción</td>
+            <td>Más pacientes que capacidad</td>
+            <td>Alta</td>
+        </tr>
+        <tr class="priority-high">
+            <td>UCI frecuentemente saturada</td>
+            <td>Crítico - Riesgo vidas</td>
+            <td>Solo 10 camas para demanda</td>
+            <td>Alta</td>
+        </tr>
+        <tr class="priority-medium">
+            <td>Personal médico sobrecargado</td>
+            <td>Medio - Afecta calidad</td>
+            <td>Ratio paciente/médico elevado</td>
+            <td>Media</td>
+        </tr>
+        <tr class="priority-medium">
+            <td>Admisión lenta en horas pico</td>
+            <td>Medio - Causa retrasos</td>
+            <td>Solo 2 personas en admisión</td>
+            <td>Media</td>
+        </tr>
+        <tr class="priority-low">
+            <td>Sistema de registro ocasionalmente lento</td>
+            <td>Bajo - Molestia operativa</td>
+            <td>Servidor con recursos limitados</td>
+            <td>Baja</td>
+        </tr>
+    </table>
+    
+    <!-- ACCIONES REALIZADAS -->
+    <h2>5. Acciones Realizadas en el Período</h2>
+    
+    <ul>
+        <li><strong>Implementación de sistema de monitoreo:</strong> Se instaló dashboard en tiempo real para supervisar flujo de pacientes y ocupación de camas</li>
+        <li><strong>Capacitación de personal:</strong> 15 enfermeros recibieron entrenamiento en manejo de emergencias</li>
+        <li><strong>Protocolo de triaje mejorado:</strong> Se redujo tiempo de clasificación de 8 a 5 minutos por paciente</li>
+        <li><strong>Comunicación con pacientes:</strong> Se implementó sistema de mensajes SMS informando tiempo de espera estimado</li>
+    </ul>
+    
+    <!-- RECOMENDACIONES -->
+    <h2>6. Recomendaciones para Enero 2026</h2>
+    
+    <table>
+        <tr>
+            <th>Recomendación</th>
+            <th>Responsable Sugerido</th>
+            <th>Tiempo Est.</th>
+            <th>Prioridad</th>
+        </tr>
+        <tr class="priority-high">
+            <td>Contratar 3 médicos adicionales</td>
+            <td>Recursos Humanos</td>
+            <td>2 semanas</td>
+            <td>Alta</td>
+        </tr>
+        <tr class="priority-high">
+            <td>Habilitar 5 camas como UCI temporal</td>
+            <td>Jefe de Operaciones</td>
+            <td>1 semana</td>
+            <td>Alta</td>
+        </tr>
+        <tr class="priority-high">
+            <td>Implementar sistema de citas escalonadas</td>
+            <td>Administración + Sistemas</td>
+            <td>3 semanas</td>
+            <td>Alta</td>
+        </tr>
+        <tr class="priority-medium">
+            <td>Agregar 1 persona en admisión horario peak</td>
+            <td>Recursos Humanos</td>
+            <td>1 semana</td>
+            <td>Media</td>
+        </tr>
+        <tr class="priority-medium">
+            <td>Actualizar servidor del sistema</td>
+            <td>Área de Sistemas</td>
+            <td>2 días</td>
+            <td>Media</td>
+        </tr>
+    </table>
+    
+    <!-- CONCLUSIÓN -->
+    <h2>7. Conclusión</h2>
+    <p>
+        El mes de diciembre presentó desafíos significativos debido al aumento de demanda por temporada de gripe. 
+        Los principales problemas fueron tiempos de espera elevados y saturación de UCI. El sistema de monitoreo 
+        implementado permitió detectar y responder a incidentes más rápidamente.
+    </p>
+    <p>
+        Para enero se recomienda enfocarse en aumentar capacidad (personal y camas UCI) e implementar sistema 
+        de citas para distribuir mejor la demanda. Con estas mejoras se espera reducir tiempo de espera a menos 
+        de 35 minutos y mantener UCI bajo 85% de ocupación.
+    </p>
+    
+    <div class="footer">
+        Reporte generado por: Juan Loyola - Área de Sistemas<br>
+        Clínica San Rafael - Sistema de Monitoreo y Gestión<br>
+        Próximo reporte: 07 de febrero de 2026
+    </div>
+</body>
+</html>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Historial de Incidentes - Clínica San Rafael</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 13px;
+        }
+        th {
+            background-color: #2c3e50;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+        td {
+            padding: 10px 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        tr:hover {
+            background-color: #f8f9fa;
+        }
+        .severity-critical {
+            background-color: #e74c3c;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        .severity-high {
+            background-color: #e67e22;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        .severity-medium {
+            background-color: #f39c12;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        .severity-low {
+            background-color: #3498db;
+            color: white;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 11px;
+            font-weight: bold;
+        }
+        .status-resolved {
+            color: #27ae60;
+            font-weight: bold;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+        }
+        .stat-card {
+            background: #ecf0f1;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            min-width: 150px;
+        }
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .stat-label {
+            color: #666;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Historial de Incidentes Resueltos</h1>
+        <div class="subtitle">
+            Clínica San Rafael - Sistema de Gestión de Incidentes<br>
+            Período: Últimos 30 días<br>
+            Generado: 07 de enero de 2026
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">45</div>
+                <div class="stat-label">Total Incidentes</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">18</div>
+                <div class="stat-label">Críticos</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">32 min</div>
+                <div class="stat-label">Tiempo Promedio</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Resueltos</div>
+            </div>
+        </div>
+        
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Fecha/Hora</th>
+                <th>Descripción</th>
+                <th>Severidad</th>
+                <th>Tiempo Resolución</th>
+                <th>Asignado</th>
+                <th>Acción Tomada</th>
+            </tr>
+            <tr>
+                <td>#INC-045</td>
+                <td>06/01 15:45</td>
+                <td>UCI al 100% de capacidad</td>
+                <td><span class="severity-critical">CRÍTICO</span></td>
+                <td>35 minutos</td>
+                <td>Dr. Pérez</td>
+                <td>Derivar paciente estable a sala observación</td>
+            </tr>
+            <tr>
+                <td>#INC-044</td>
+                <td>06/01 11:20</td>
+                <td>Tiempo espera supera 90 minutos</td>
+                <td><span class="severity-medium">MEDIO</span></td>
+                <td>40 minutos</td>
+                <td>Coord. Admisión</td>
+                <td>Activar médico adicional de emergencia</td>
+            </tr>
+            <tr>
+                <td>#INC-043</td>
+                <td>05/01 20:15</td>
+                <td>Ventilador UCI no disponible</td>
+                <td><span class="severity-high">ALTO</span></td>
+                <td>15 minutos</td>
+                <td>Enf. Ramírez</td>
+                <td>Trasladar ventilador desde pabellón 2</td>
+            </tr>
+            <tr>
+                <td>#INC-042</td>
+                <td>05/01 14:30</td>
+                <td>23 pacientes esperando en recepción</td>
+                <td><span class="severity-medium">MEDIO</span></td>
+                <td>50 minutos</td>
+                <td>Coord. Admisión</td>
+                <td>Priorizar casos según triaje, informar tiempos</td>
+            </tr>
+            <tr>
+                <td>#INC-041</td>
+                <td>04/01 22:10</td>
+                <td>UCI 95% ocupada con 2 emergencias entrantes</td>
+                <td><span class="severity-critical">CRÍTICO</span></td>
+                <td>25 minutos</td>
+                <td>Dr. Soto</td>
+                <td>Dar alta a paciente estable, liberar cama</td>
+            </tr>
+            <tr>
+                <td>#INC-040</td>
+                <td>04/01 16:00</td>
+                <td>Sistema de registro con lentitud</td>
+                <td><span class="severity-low">BAJO</span></td>
+                <td>1 hora 30 min</td>
+                <td>Sistemas (Juan)</td>
+                <td>Reiniciar servidor, liberar caché</td>
+            </tr>
+            <tr>
+                <td>#INC-039</td>
+                <td>03/01 10:45</td>
+                <td>Solo 2 enfermeros en turno mañana</td>
+                <td><span class="severity-high">ALTO</span></td>
+                <td>20 minutos</td>
+                <td>Jefe RRHH</td>
+                <td>Contactar enfermero de guardia, extender turno</td>
+            </tr>
+            <tr>
+                <td>#INC-038</td>
+                <td>02/01 18:20</td>
+                <td>Paciente esperando 120 minutos</td>
+                <td><span class="severity-high">ALTO</span></td>
+                <td>10 minutos</td>
+                <td>Dr. López</td>
+                <td>Atención prioritaria inmediata</td>
+            </tr>
+            <tr>
+                <td>#INC-037</td>
+                <td>02/01 09:30</td>
+                <td>Camas generales al 90%</td>
+                <td><span class="severity-medium">MEDIO</span></td>
+                <td>45 minutos</td>
+                <td>Coord. Camas</td>
+                <td>Acelerar altas médicas, preparar camas</td>
+            </tr>
+            <tr>
+                <td>#INC-036</td>
+                <td>01/01 23:55</td>
+                <td>UCI 100% durante fiestas</td>
+                <td><span class="severity-critical">CRÍTICO</span></td>
+                <td>40 minutos</td>
+                <td>Dr. Pérez</td>
+                <td>Coordinar traslado paciente a clínica asociada</td>
+            </tr>
+            <tr>
+                <td>#INC-035</td>
+                <td>31/12 19:00</td>
+                <td>Oxígeno bajo en sala 3</td>
+                <td><span class="severity-high">ALTO</span></td>
+                <td>12 minutos</td>
+                <td>Mantención</td>
+                <td>Cambiar cilindro de oxígeno</td>
+            </tr>
+            <tr>
+                <td>#INC-034</td>
+                <td>30/12 13:15</td>
+                <td>Tiempo espera 70 minutos</td>
+                <td><span class="severity-medium">MEDIO</span></td>
+                <td>35 minutos</td>
+                <td>Coord. Admisión</td>
+                <td>Informar a pacientes, ofrecer café</td>
+            </tr>
+            <tr>
+                <td>#INC-033</td>
+                <td>29/12 11:00</td>
+                <td>Monitor cardíaco fallando en UCI</td>
+                <td><span class="severity-high">ALTO</span></td>
+                <td>18 minutos</td>
+                <td>Biomédica</td>
+                <td>Reemplazar con monitor de respaldo</td>
+            </tr>
+            <tr>
+                <td>#INC-032</td>
+                <td>28/12 16:40</td>
+                <td>Personal médico reporta sobrecarga</td>
+                <td><span class="severity-medium">MEDIO</span></td>
+                <td>2 horas</td>
+                <td>Jefe RRHH</td>
+                <td>Redistribuir turnos, contactar refuerzos</td>
+            </tr>
+            <tr>
+                <td>#INC-031</td>
+                <td>27/12 08:30</td>
+                <td>UCI 88% ocupación con tendencia al alza</td>
+                <td><span class="severity-high">ALTO</span></td>
+                <td>30 minutos</td>
+                <td>Dr. Soto</td>
+                <td>Evaluar altas tempranas, preparar contingencia</td>
+            </tr>
+        </table>
+        
+        <div style="margin-top: 30px; padding: 15px; background: #ecf0f1; border-left: 4px solid #e74c3c;">
+            <strong>Observaciones:</strong>
+            <ul>
+                <li>El 40% de los incidentes están relacionados con saturación de UCI</li>
+                <li>Horario crítico: 10:00-12:00 y 18:00-20:00 hrs</li>
+                <li>Tiempo promedio de resolución ha mejorado de 42 a 32 minutos</li>
+                <li>Se requiere aumentar capacidad de UCI para reducir incidentes críticos</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
